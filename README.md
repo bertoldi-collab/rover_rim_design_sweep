@@ -38,6 +38,7 @@ Units system is defined in are mm, N and MPa throughout.
    ```
 3. Open Abaqus 2025 in sampling/sweep_displacement/. Use File->Run Script and sleect abaqusRun.py   
 
+Total install time taking approximately 30-60 minutes.
 
 **Expected output** (written under `simulation/sampling/sweep_displacement/results/`):
 
@@ -49,7 +50,7 @@ results/wood_0.300mm/
     └── actuation.csv                                           # force-displacement curve
 ```
 
-Each `actuation.csv` has the columns `Time, U1, U2, RF1, RF2`. These are the displacement (mm) and reaction force (N) at the rim mid-point, in x and y. The mid-point is pushed 25 mm inward along 45°, so the last row should show `U1 = U2 ≈ -17.68 mm`. The script should end with `Finished with 0 errors`. Check your result against the files in `example_output/`.
+Each `actuation.csv` has the columns `Time, U1, U2, RF1, RF2`. These are the displacement (mm) and reaction force (N) at the rim mid-point, in x and y. The mid-point is pushed 25 mm inward along 45°, so the last row should show `U1 = U2 ≈ -17.68 mm`. The script should end with `Finished with 0 errors`. Check your result against the files in `example_output/`. Normal run time of <5 mins for each individual sample.
 
 ## 4. Instructions for use
 
